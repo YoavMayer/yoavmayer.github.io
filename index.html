@@ -3,302 +3,279 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Yoav Mayer, Independent AI &amp; Automation Consultant</title>
-<meta name="description" content="Yoav Mayer, independent AI and automation consultant. I bring automation and AI agents into businesses and software companies, starting from where the team stands today.">
-<meta property="og:title" content="Yoav Mayer, Independent AI &amp; Automation Consultant">
-<meta property="og:description" content="I bring automation and AI agents into businesses and software companies, starting from where the team stands today.">
+<title>Yoav Mayer, AI Solutions Engineer</title>
+<meta name="description" content="Yoav Mayer builds AI agents with Claude Code and connects business systems through their APIs, from mapping the process to production.">
+<link rel="canonical" href="https://yoavmayer.github.io/">
+<meta property="og:title" content="Yoav Mayer, AI Solutions Engineer">
+<meta property="og:description" content="AI agents and integrations that hold up in daily work.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://yoavmayer.github.io/">
 <meta property="og:image" content="https://yoavmayer.github.io/assets/og-image.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<meta name="theme-color" content="#14213d">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@100..115,400..700&display=swap">
 <style>
   :root {
-    --bg: #f5f1e8;
-    --panel: #fffdf8;
-    --line: #e2dccd;
-    --text: #1d2230;
-    --muted: #5a5f6c;
-    --accent: #0e6b5b;
-    --accent-soft: #e1efe9;
-    --tag: #efe9db;
-    --serif: "Fraunces", Georgia, "Times New Roman", serif;
-    --sans: "IBM Plex Sans", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
-    --mono: "IBM Plex Mono", ui-monospace, Menlo, Consolas, monospace;
-    color-scheme: light dark;
+    --paper: #f5f7fa; --card: #fff; --ink: #14213d; --ink-2: #2c3b5e;
+    --muted: #536079; --line: #d3dae6; --signal: #ffc21a;
+    color-scheme: light;
   }
-  @media (prefers-color-scheme: dark) {
-    :root {
-      --bg: #12151b;
-      --panel: #191d25;
-      --line: #2a303b;
-      --text: #e8e5dd;
-      --muted: #a2a7b3;
-      --accent: #74c9b4;
-      --accent-soft: #1d2f2c;
-      --tag: #222833;
-    }
-  }
-  * { margin: 0; padding: 0; box-sizing: border-box; }
-  body {
-    background: var(--bg); color: var(--text);
-    font-family: var(--sans); font-size: 17px; line-height: 1.6;
-    -webkit-font-smoothing: antialiased;
-  }
-  a { color: var(--accent); text-underline-offset: 3px; }
-  a:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; border-radius: 3px; }
-  .wrap { max-width: 880px; margin: 0 auto; padding: 0 16px; }
-  @media (min-width: 600px) { .wrap { padding: 0 28px; } }
+  *, *::before, *::after { box-sizing: border-box; }
+  * { margin: 0; padding: 0; min-width: 0; }
+  html { scroll-behavior: smooth; scroll-padding-top: 24px; -webkit-text-size-adjust: 100%; }
+  body { background: var(--paper); color: var(--ink); font: 400 18px/1.6 Archivo, "Segoe UI", Arial, sans-serif; -webkit-font-smoothing: antialiased; }
+  a { color: inherit; text-underline-offset: 4px; text-decoration-thickness: 1px; }
+  a:hover { text-decoration-thickness: 2px; }
+  a:focus-visible { outline: 3px solid var(--ink); outline-offset: 3px; border-radius: 4px; }
+  .wrap { max-width: 1120px; margin: 0 auto; padding: 0 20px; }
+  h1, h2, h3 { font-stretch: 112%; font-weight: 650; letter-spacing: -.022em; line-height: 1.1; text-wrap: balance; }
 
-  .topbar {
-    display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap;
-    gap: 8px 20px; padding: 22px 0; border-bottom: 1px solid var(--line);
-    font-family: var(--mono); font-size: 13px;
-  }
-  .topbar .site { color: var(--muted); }
-  .topbar nav { display: flex; gap: 18px; flex-wrap: wrap; }
-  .topbar nav a { color: var(--muted); text-decoration: none; }
-  .topbar nav a:hover { color: var(--text); }
+  header { display: flex; justify-content: space-between; align-items: center; gap: 16px; padding: 13px 0; }
+  header > a, nav a { display: inline-flex; align-items: center; min-height: 44px; }
+  header > a { font-weight: 650; font-stretch: 112%; text-decoration: none; }
+  nav { display: flex; gap: 26px; font-size: 16px; }
+  nav a { text-decoration: none; color: var(--muted); }
+  nav a:hover { color: var(--ink); text-decoration: underline; }
 
-  .hero { padding: 72px 0 56px; }
-  .hero h1 {
-    font-family: var(--serif); font-weight: 650;
-    font-size: clamp(2.4rem, 8vw, 3.8rem); line-height: 1.05; letter-spacing: -0.02em;
-  }
-  .hero .role { margin-top: 16px; font-size: clamp(1.05rem, 3vw, 1.3rem); font-weight: 500; }
-  .hero .role span { color: var(--accent); }
-  .hero .lede { margin-top: 18px; max-width: 60ch; color: var(--muted); }
+  .hero { display: grid; grid-template-columns: 1fr 330px; gap: 72px; align-items: center; padding: 44px 0 48px; }
+  .hero h1 { font-size: clamp(2.35rem, 5.4vw, 4.1rem); line-height: 1.03; }
+  .hero p { font-size: 20px; max-width: 34em; margin-top: 24px; color: var(--ink-2); }
+  .hero img { width: 100%; height: auto; display: block; border-radius: 8px; }
+  .act { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 26px; margin-top: 32px; }
+  .btn { display: inline-flex; align-items: center; min-height: 52px; padding: 0 26px; border-radius: 6px; background: var(--ink); color: #fff; font-weight: 600; text-decoration: none; }
+  .btn:hover { background: var(--ink-2); }
+  .act a:not(.btn) { min-height: 44px; display: inline-flex; align-items: center; font-weight: 500; }
+  .where { font-size: 16px !important; color: var(--muted) !important; margin-top: 18px !important; }
 
-  h2.section {
-    font-family: var(--mono); font-size: 12.5px; font-weight: 500; letter-spacing: .12em;
-    text-transform: uppercase; color: var(--muted); margin: 8px 0 18px;
-  }
-  .cards { display: flex; flex-direction: column; gap: 22px; padding-bottom: 48px; }
-  .card {
-    background: var(--panel); border: 1px solid var(--line); border-radius: 12px;
-    padding: 22px 18px;
-  }
-  @media (min-width: 600px) { .card { padding: 30px 32px; } }
-  .card .status {
-    font-family: var(--mono); font-size: 12.5px; color: var(--accent);
-    display: flex; gap: 8px; align-items: center; margin-bottom: 10px;
-  }
-  .card .status::before {
-    content: ""; width: 7px; height: 7px; border-radius: 50%; background: var(--accent); flex: none;
-  }
-  .card h3 {
-    font-family: var(--serif); font-weight: 600; font-size: 1.45rem;
-    line-height: 1.25; letter-spacing: -0.01em; margin-bottom: 8px;
-  }
-  .card .problem { font-weight: 500; margin-bottom: 10px; }
-  .card p { max-width: 64ch; }
-  .card p + p { margin-top: 10px; }
-  .card .body { color: var(--muted); }
+  section { padding: 60px 0; }
+  section + section { border-top: 2px solid var(--ink); }
+  h2 { font-size: clamp(1.75rem, 3.4vw, 2.4rem); }
+  .lead { color: var(--muted); margin-top: 12px; max-width: 40em; }
+  .key { display: inline-block; background: var(--signal); color: var(--ink); padding: 0 8px; border-radius: 4px; font-weight: 600; }
 
-  .figures { display: flex; flex-wrap: wrap; gap: 14px 28px; margin-top: 18px; }
-  .figures div { min-width: 0; max-width: 240px; }
-  .figures b {
-    display: block; font-family: var(--serif); font-weight: 600;
-    font-size: 1.6rem; line-height: 1.1; color: var(--text);
-  }
-  .figures span { font-size: 13.5px; color: var(--muted); line-height: 1.4; display: block; margin-top: 4px; }
+  .work { display: grid; grid-template-columns: 5fr 6fr; gap: 28px 72px; align-items: start; padding: 44px 0; border-top: 1px solid var(--line); }
+  .work:first-of-type { margin-top: 24px; border-top: 0; }
+  .work:last-of-type { padding-bottom: 0; }
+  .work h3 { font-size: clamp(1.45rem, 2.5vw, 1.85rem); line-height: 1.16; margin-top: 8px; }
+  .name { font-weight: 600; font-size: 16px; color: var(--muted); }
+  .work p + p, .work h3 + p { margin-top: 16px; }
+  .stack { text-wrap: balance; font-size: 16px; color: var(--muted); }
+  .links { display: flex; flex-wrap: wrap; gap: 4px 22px; font-weight: 500; font-size: 17px; }
+  .links a { min-height: 44px; display: inline-flex; align-items: center; }
 
-  .tags { display: flex; flex-wrap: wrap; gap: 7px; margin-top: 18px; list-style: none; }
-  .tags li {
-    font-family: var(--mono); font-size: 12px; color: var(--text);
-    background: var(--tag); border-radius: 999px; padding: 3px 11px;
-  }
-  .links { margin-top: 16px; display: flex; flex-wrap: wrap; gap: 6px 22px; font-size: 15px; }
-  .links a { overflow-wrap: anywhere; }
-  .links .private { color: var(--muted); font-family: var(--mono); font-size: 13px; }
+  .path { list-style: none; background: var(--card); border: 1px solid var(--line); border-radius: 8px; padding: 24px 28px; }
+  .path li { position: relative; padding: 0 0 20px 34px; line-height: 1.4; }
+  .path li:last-child:not(.hand) { padding-bottom: 0; }
+  .path li::before { content: ""; position: absolute; left: 0; top: 3px; width: 18px; height: 18px; border-radius: 50%; border: 3px solid var(--ink); background: var(--card); z-index: 1; }
+  .path li:not(:last-child)::after { content: ""; position: absolute; left: 8px; top: 21px; bottom: -3px; width: 2px; background: var(--ink); }
+  .path b { font-weight: 600; display: block; }
+  .path span { color: var(--muted); font-size: 16px; }
+  .path li.hand { margin: 0 -12px 16px; padding: 11px 14px 11px 46px; background: linear-gradient(var(--ink),var(--ink)) 20px 0/2px 16px no-repeat, var(--signal); border-radius: 6px; }
+  .path li.hand::before { left: 12px; top: 14px; background: var(--ink); }
+  .path li.hand:not(:last-child)::after { left: 20px; top: 32px; bottom: -19px; }
+  .path .hand span { color: var(--ink); }
+  .path li.hand:last-child { margin-bottom: -10px; }
 
-  .shot { margin-top: 22px; }
-  .shot img { display: block; width: 100%; height: auto; border-radius: 8px; border: 1px solid var(--line); }
-  .shot figcaption { margin-top: 8px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
+  figure img { display: block; width: 100%; height: auto; border: 1px solid var(--line); border-radius: 8px; }
+  figcaption { font-size: 15px; color: var(--muted); margin-top: 10px; }
 
-  .strip {
-    border-top: 1px solid var(--line); border-bottom: 1px solid var(--line);
-    padding: 26px 0 30px; margin-bottom: 48px;
-  }
-  .strip ul { list-style: none; display: grid; gap: 10px; }
-  .strip li { padding-left: 18px; position: relative; color: var(--muted); }
-  .strip li::before {
-    content: ""; position: absolute; left: 0; top: .7em;
-    width: 8px; height: 1px; background: var(--accent);
-  }
-  .strip li b { color: var(--text); font-weight: 600; }
+  .more { display: grid; grid-template-columns: 5fr 6fr; gap: 32px 72px; margin-top: 36px; }
+  .more h3 { font-size: 1.25rem; line-height: 1.25; }
+  .more p { margin-top: 8px; color: var(--ink-2); }
 
-  .card.arad ul { margin-top: 12px; padding-left: 20px; color: var(--muted); max-width: 64ch; }
-  .card.arad li + li { margin-top: 6px; }
+  .steps { list-style: none; counter-reset: s; display: grid; grid-template-columns: repeat(4, 1fr); gap: 32px; margin-top: 40px; }
+  .steps li { counter-increment: s; border-top: 3px solid var(--ink); padding-top: 16px; }
+  .steps li.hand { border-color: var(--signal); }
+  .steps b { display: block; font-weight: 650; font-stretch: 112%; font-size: 1.15rem; margin-bottom: 6px; }
+  .steps li.hand b { background: var(--signal); padding: 0 8px; margin-left: -8px; border-radius: 4px; width: fit-content; }
+  .steps b::before { content: counter(s) ". "; }
+  .steps p { color: var(--ink-2); font-size: 17px; }
 
-  .contact { padding: 40px 0 56px; }
-  .contact-row { display: flex; flex-wrap: wrap; gap: 12px; }
-  .contact-row a {
-    font-family: var(--mono); font-size: 14px; text-decoration: none; color: var(--text);
-    background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 11px 16px;
-    overflow-wrap: anywhere;
+  .role { display: grid; grid-template-columns: 200px 1fr; gap: 8px 40px; margin-top: 40px; }
+  .role .when { color: var(--muted); }
+  .role h3 { font-size: 1.35rem; line-height: 1.25; }
+  .role ul { margin-top: 14px; padding-left: 20px; max-width: 46em; }
+  .role h3 + p { margin-top: 8px; color: var(--ink-2); max-width: 46em; }
+  .role li + li { margin-top: 10px; }
+
+  .tools { display: grid; grid-template-columns: 240px 1fr; gap: 0; margin-top: 28px; }
+  .tools dt { font-weight: 600; } .tools dt, .tools dd { padding: 12px 0; border-bottom: 1px solid var(--line); }
+  .tools dt { padding-right: 40px; } .tools dt:last-of-type, .tools dd:last-of-type { border-bottom: 0; }
+
+  footer { background: var(--ink); color: #fff; padding: 60px 0; margin-top: 20px; }
+  footer h2 { max-width: 18em; }
+  footer .btn { background: var(--signal); color: var(--ink); }
+  footer .btn:hover { background: #ffd04d; }
+  footer a:focus-visible { outline-color: var(--signal); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 22px; padding: 12px 0 36px; }
+    .hero img { width: 104px; height: 104px; object-fit: cover; border-radius: 50%; } .hero picture { grid-row: 1; }
+    .hero p { font-size: 18px; margin-top: 18px; }
+    section { padding: 40px 0; }
+    .work { grid-template-columns: 1fr; gap: 22px; padding: 36px 0; }
+    .more, .role, .tools { grid-template-columns: 1fr; }
+    .steps { grid-template-columns: 1fr; gap: 24px; }
+    .tools dt { border: 0; padding-bottom: 0; } .tools dd { padding-top: 2px; }
   }
-  .contact-row a:hover { border-color: var(--accent); }
-  .contact-row a span { color: var(--muted); margin-right: 8px; }
-  .fineprint { margin-top: 28px; font-family: var(--mono); font-size: 12px; color: var(--muted); }
-  .hero .open { margin-top: 18px; font-weight: 500; }
-  .hero .stack { margin-top: 14px; max-width: 64ch; font-size: 15px; color: var(--muted); }
-  .card.short { padding: 18px 18px; }
-  @media (min-width: 600px) { .card.short { padding: 22px 32px; } }
-  .card.short h3 { font-size: 1.2rem; }
-  .card.short .links { margin-top: 10px; }
-  .strip p { color: var(--muted); max-width: 64ch; }
-  .card .shot { margin: 0 0 18px; }
-  .parts { margin-top: 6px; max-width: 64ch; }
-  .parts dt {
-    font-family: var(--mono); font-size: 12px; letter-spacing: .08em; text-transform: uppercase;
-    color: var(--accent); margin-top: 10px;
-  }
-  .parts dt:first-child { margin-top: 0; }
-  .parts dd { margin: 2px 0 0; }
-  @media (min-width: 700px) {
-    .parts { display: grid; grid-template-columns: 120px 1fr; gap: 10px 18px; }
-    .parts dt { margin-top: 3px; }
-    .parts dd { margin: 0; }
-  }
+  @media (max-width: 520px) { nav a:not(:last-child) { display: none; } .path { padding: 20px; } .path li { padding-bottom: 14px; } .path li.hand { margin-left: -10px; margin-right: -10px; padding-left: 44px; background-position: 18px 0, 0 0; } .path li.hand::before { left: 10px; } .path li.hand:not(:last-child)::after { left: 18px; } body { font-size: 17px; } .btn { width: 100%; justify-content: center; } }
+  @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 </style>
 </head>
 <body>
 <div class="wrap">
-
-  <header class="topbar">
-    <span class="site">yoavmayer.github.io</span>
-    <nav aria-label="Sections">
-      <a href="#ai">ai</a>
-      <a href="#projects">projects</a>
-      <a href="#arad">arad</a>
-      <a href="#contact">contact</a>
-    </nav>
+  <header>
+    <a href="#top">Yoav Mayer</a>
+    <nav aria-label="Sections"><a href="#work">Work</a><a href="#how">How I work</a><a href="#experience">Experience</a><a href="#contact">Contact</a></nav>
   </header>
 
-  <section class="hero">
-    <h1>Yoav Mayer</h1>
-    <p class="role"><span>Independent AI &amp; Automation Consultant.</span> Automation and AI agents brought in step by step, without breaking what works.</p>
-    <p class="open">I bring automation and AI agents into businesses and software companies, starting from where the team stands today. If nothing is automated yet, I sit with the team, map the work that repeats every day and automate it. If the team already works with data and AI, I build agents and AI systems into how the team already works, so the work moves faster and the output gets better.</p>
-    <p class="open">Tell me where your team stands today, and in a short call I will tell you where I would start and what it takes. <a href="mailto:yoavmayer@gmail.com">yoavmayer@gmail.com</a></p>
-    <p class="lede">Before going independent in March 2026, I spent 12 years in industrial R&amp;D at Arad Technologies. For the last seven I led the automation and software infrastructure team, which owned the build, the releases and the test tooling for all of R&amp;D. Nothing went to production there before it was tested on the real system. I have built with language models since early 2025, and I work the same way today: changes go in step by step, a person checks the work at first, more moves to the system as trust grows, and what already works keeps working.</p>
-  </section>
-
-  <main>
-    <section class="strip" aria-labelledby="ai">
-      <h2 class="section" id="ai">How I work with AI</h2>
-      <p>I count a tool only when it saves real time every week, when other people use it, or when a manual step is gone.</p>
-      <ul style="margin-top:14px">
-        <li><b>Time.</b> For a small business, over 85% of the manual invoicing work is gone, and the regular monthly invoices now go out on their own, by the owner's choice.</li>
-        <li><b>Used by others.</b> An open-source AI agent project replaced its own dashboard with mine.</li>
-        <li><b>New work.</b> A Hebrew podcast spent a lot of time on prep and had barely any social clips. Now a set of agents does the prep and makes the clips, and I choose what goes out.</li>
-      </ul>
-    </section>
-
-    <h2 class="section" id="projects">Projects</h2>
-    <div class="cards">
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-invoicing.svg" width="1200" height="630" loading="lazy" alt="Illustration with made-up content: a laptop showing a board of invoice rows, a dotted path to an invoice with a check mark, and one approve button."></figure>
-        <p class="status">In production</p>
-        <h3>CRM to invoicing integration for a small business</h3>
-        <dl class="parts">
-          <dt>For</dt><dd>The owner of a small business.</dd>
-          <dt>The problem</dt><dd>Every invoice was retyped by hand from her CRM into her invoicing system, sent to the client by email with a copied link, and the CRM was then updated by hand.</dd>
-          <dt>What I did</dt><dd>After mapping the process with her, I connected the two systems through their APIs and webhooks. A deal's status now prepares the invoice, one click from her sends it to the client with the PDF, and the CRM updates itself. A deal is never billed twice, and every invoice traces back to its CRM record.</dd>
-          <dt>Result</dt><dd>Over 85% of the manual invoicing work is gone.</dd>
-        </dl>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-podcast-bot.svg" width="1200" height="630" loading="lazy" alt="Illustration: a phone with a question and an answer that quotes a passage, headphones, a sound wave, a football and transcript sheets."></figure>
-        <h3>A multi-agent system for a Hebrew podcast</h3>
-        <p>A Hebrew podcast spent a lot of time on episode prep and had almost no social clips. I built a set of agents its hosts and panelists use: nightly transcription, research briefs before each episode, reels with proofread subtitles, analysis after each episode, and a Telegram bot that answers questions by quoting past episodes. It saves the hosts a lot of prep and produces the social clips. The transcription side, podcast-intel, is open source.</p>
-        <p class="links">
-          <a href="https://github.com/YoavMayer/podcast-intel">podcast-intel on GitHub</a>
-          <span class="private">system repo private, demo on request</span>
-        </p>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-observer.svg" width="1200" height="630" loading="lazy" alt="Illustration: a drawn laptop showing a blurred screenshot of my own dashboard, with check marks, a progress card and a badge for a run that is waiting for a person."></figure>
-        <p class="status">Open source, merged upstream and published on npm</p>
-        <h3>Babysitter observer dashboard</h3>
-        <dl class="parts">
-          <dt>For</dt><dd>Teams that hand long jobs to AI agents with Babysitter, an open-source framework for running AI agents.</dd>
-          <dt>The problem</dt><dd>AI agents pause when a person has to approve a step. In the old dashboard the approval never got through, and nothing showed an error.</dd>
-          <dt>What I did</dt><dd>I built a new dashboard where you watch the agents work and give the approval. In August 2026 the project replaced the old one with mine.</dd>
-          <dt>Result</dt><dd>One screen shows every agent job, how long each step took, what got stuck and what waits for a person's OK, and can bring back any past run. Approvals now get through.</dd>
-        </dl>
-        <p class="links">
-          <a href="https://github.com/a5c-ai/babysitter/tree/main/packages/observer-dashboard">Dashboard in the Babysitter repo</a>
-          <a href="https://github.com/a5c-ai/babysitter/pull/1413">The change that swapped it in</a>
-        </p>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-interpretation.svg" width="1200" height="630" loading="lazy" alt="Illustration: a microphone on a stage, a speech bubble with a Hebrew letter and one with an English letter, a sound wave into an earpiece, and a glossary with a check mark."></figure>
-        <p class="status">Ran live at a medical conference, 4 and 5 November 2026</p>
-        <h3>Live translation at a medical conference</h3>
-        <p>At an Israeli medical conference the lecturers spoke Hebrew, and visiting doctors read and heard the talks in English on their own phones while the lecturer was still talking. I built that app: speech to text, then translation by a language model over its API, checked against a medical glossary.</p>
-        <p class="problem">Before the event it was tested on recorded talks it had not seen. It works for any source language.</p>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-research.svg" width="1200" height="630" loading="lazy" alt="Illustration: a report with each claim ticked and one crossed out, source sheets, a magnifier, a moon for the nightly run and a rewrite loop."></figure>
-        <h3>Research reports that get fact-checked</h3>
-        <dl class="parts">
-          <dt>For</dt><dd>Anyone who makes decisions from written research.</dd>
-          <dt>The problem</dt><dd>A report written by AI can state things its sources don't say.</dd>
-          <dt>What I did</dt><dd>One agent writes a sourced report. A second agent checks every cited claim against its source page and sends failures back for a rewrite.</dd>
-          <dt>Result</dt><dd>No report is released until every cited claim matches its source page.</dd>
-        </dl>
-        <p class="links"><span class="private">private repo</span></p>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-skills.svg" width="1200" height="630" loading="lazy" alt="Illustration: a laptop terminal with a passing test check and an open photo book with picture placeholders, puzzle pieces around them."></figure>
-        <h3>Photo books, with AI doing the sorting</h3>
-        <p>Making a printed photo book meant sorting and picking every photo by hand. I packaged the work as Claude skills that sort photos by date, shortlist photos for a person to choose, group faces and lay out print-ready pages, with an installer and a click-by-click guide that people without a technical background run on their own. It cut the manual work by over 80%.</p>
-      </article>
-
-      <article class="card">
-        <figure class="shot"><img src="assets/illus-chatbot.svg" width="1200" height="630" loading="lazy" alt="Illustration with made-up content: a phone with a short chat, a shield with a check on one answer, a hand-off to a person with a headset, and a small shop."></figure>
-        <h3>A product-advice chatbot for a small business</h3>
-        <p>I built a product-advice chatbot demo from a small business's product sheet. The spec showed the product data needed cleanup and clear categories before any bot could answer reliably, so the plan starts there.</p>
-      </article>
+  <main id="top">
+    <div class="hero">
+      <div>
+        <h1>AI agents and integrations that hold up in daily work</h1>
+        <p>I'm Yoav Mayer, an AI Solutions Engineer. I build AI agents and connect business systems through their APIs, from mapping the process to production. I work with Claude Code every day. Before going independent I spent 12 years in industrial R&amp;D at Arad, seven of them leading the automation and software infrastructure team.</p>
+        <div class="act"><a class="btn" href="mailto:yoavmayer@gmail.com">Email me</a><a href="https://www.linkedin.com/in/yoavmayer/">LinkedIn</a><a href="https://github.com/YoavMayer">GitHub</a></div>
+        <p class="where">Haifa, Israel. Hebrew and English.</p>
+      </div>
+      <picture><source media="(max-width: 860px)" srcset="assets/yoav-mayer-face.jpg" width="300" height="300"><img src="assets/yoav-mayer.jpg" width="520" height="650" alt="Yoav Mayer"></picture>
     </div>
 
-    <section class="strip" aria-labelledby="home">
-      <h2 class="section" id="home">Home builds</h2>
-      <p>At home I turn repeated chores into small automations: a weekly grocery basket priced across Israeli supermarket chains, a Hebrew World Cup pool that replaced my friends' shared spreadsheet, a monthly family finance report and event-ticket alerts.</p>
+    <section id="work">
+      <h2>Selected work</h2>
+      <p class="lead">How each system runs. The <span class="key">yellow step</span> is where a person decides.</p>
+
+      <article class="work">
+        <div>
+          <p class="name">CRM to invoicing integration, in production</p>
+          <h3>Over 85% of the manual invoicing work is gone</h3>
+          <p>Every invoice used to be retyped from the CRM into the invoicing system. I mapped the process with the owner, connected the two systems and tested them in a separate environment. The monthly invoices now go out together after one approval, with no drafts to handle, and a repeated request does not make a second invoice.</p>
+          <p class="stack">JavaScript, Cloudflare Workers, monday.com API, REST, webhooks</p>
+        </div>
+        <ol class="path">
+          <li><b>A document type is chosen in the CRM</b><span>A webhook tells the code</span></li>
+          <li><b>The row is read again from the CRM</b><span>The message itself is never trusted</span></li>
+          <li><b>One lock per row and document type</b><span>Two identical messages still make one invoice</span></li>
+          <li class="hand"><b>A person approves the invoice</b><span>Monthly invoices are previewed and approved together, in one click</span></li>
+          <li><b>The invoice number and link return to the CRM</b></li>
+        </ol>
+      </article>
+
+      <article class="work">
+        <div>
+          <p class="name">Research agent and RAG for a podcast team</p>
+          <h3>Answers from the podcast's own archive, with the episode and the quote</h3>
+          <p>The team asks a question in Hebrew and gets an answer from its own archive. The source list is built by code from what the search found, so the model cannot invent one. Scheduled jobs transcribe new episodes and prepare a brief before each recording.</p>
+          <p class="stack">Python, RAG, ChromaDB, <span style="white-space:nowrap">BGE-M3</span> embeddings, reranking, Claude</p>
+        </div>
+        <ol class="path">
+          <li><b>Transcripts are split and embedded</b><span>Each passage keeps its episode and minute</span></li>
+          <li><b>The search brings the closest passages</b></li>
+          <li><b>A second model keeps the best matches</b><span>It reads the question and the passage together</span></li>
+          <li><b>The answer is written only from those</b><span>The model is told to say when they hold no answer</span></li>
+          <li class="hand"><b>The team checks the quote next to the answer</b></li>
+        </ol>
+      </article>
+
+      <article class="work">
+        <div>
+          <p class="name">Dashboard for Babysitter, an open-source AI agent framework</p>
+          <h3>One screen shows every agent job and what waits for a person</h3>
+          <p>Agents pause when someone has to approve a step, and that is easy to miss. I built the dashboard and contributed it in March 2026. The August version added a board view and lets you answer an approval from the screen. It is published on npm.</p>
+          <p class="stack">TypeScript, Next.js, React, <span style="white-space:nowrap">server-sent events</span></p>
+          <p class="links"><a href="https://github.com/a5c-ai/babysitter/tree/main/packages/observer-dashboard">Code</a><a href="https://github.com/a5c-ai/babysitter/pull/1413">The August change</a></p>
+        </div>
+        <figure><picture><source media="(max-width: 520px)" srcset="assets/observer-board-phone.webp" width="886" height="652"><img src="assets/observer-board.webp" width="1324" height="652" loading="lazy" alt="The dashboard's board: two jobs need a person, three are working, five are done. The first card asks whether to send a monthly report."></picture><figcaption>The real dashboard, with sample data</figcaption></figure>
+      </article>
+
+      <article class="work">
+        <div>
+          <p class="name">Live translation at a medical conference, November 2026</p>
+          <h3>Visiting doctors followed Hebrew talks in English on their own phones</h3>
+          <p>The text appeared within seconds, while the lecturer was still talking. A fast draft shows first, then a checked line replaces it. Guests could also listen in English.</p>
+          <p class="stack">Python, speech to text, Gemini API, Cloudflare Workers, <span style="white-space:nowrap">server-sent events</span></p>
+        </div>
+        <ol class="path">
+          <li><b>The hall's sound goes to speech to text</b></li>
+          <li><b>A draft translation appears at once</b><span>In grey, on every phone</span></li>
+          <li><b>A second model checks it</b><span>Against a medical glossary</span></li>
+          <li><b>Code checks numbers, drugs and negations</b></li>
+          <li><b>The checked line replaces the draft</b></li>
+        </ol>
+      </article>
     </section>
 
-    <h2 class="section" id="arad">At Arad Technologies</h2>
-    <article class="card arad">
-      <p class="status">December 2018 to February 2026</p>
-      <h3>Automation and software infrastructure team leader, Arad Technologies</h3>
-      <ul>
-        <li>Managed a team of five engineers and subcontractors that owned R&amp;D's CI/CD and artifact management, internal applications, test automation and software infrastructure, and ran its work plans, sprints and retrospectives.</li>
-        <li>With the team, specified and developed a new calibration and test platform for the production line, a set of .NET services that talks to meters over Bluetooth, then led its integration and brought up a new production line on it. Moving most processing off the meter's embedded card ended the wait for subcontractor firmware releases and made calibration at least 4x faster.</li>
-        <li>Ran the R&amp;D automation lab and automated over 70% of the firmware team's regression testing: C# sanity, regression and end-to-end tests on real meters, run during development and on every official release, covering the display, current consumption, over-the-air updates and configuration upload.</li>
-        <li>Owned the production-line testers for the whole first generation of ultrasonic meters, from design to maintenance.</li>
-        <li>Designed the communication protocols between the company's meters and its test benches (Bluetooth, NFC, LoRa, cellular and wired links), and led the in-house C# application R&amp;D uses for all communication with the meter (commands, log downloads, over-the-air firmware updates), and split the shared communication software into separate services and packages.</li>
-        <li>Moved the team from SVN to Git on Azure DevOps, with pipeline builds and versioned releases promoted from development to production.</li>
-      </ul>
-    </article>
+    <section aria-labelledby="more">
+      <h2 id="more">More work</h2>
+      <div class="more">
+        <div><h3>Research reports that check themselves</h3><p>One agent writes a sourced report. A second agent checks every cited claim against its source page and sends failures back for a rewrite.</p></div>
+        <div><h3>Claude skills for photo books</h3><p>Skills that sort, shortlist and lay out print-ready pages, with an installer and a guide for people without a technical background. Over 80% of the manual work is gone.</p></div>
+      </div>
+    </section>
+
+    <section id="how">
+      <h2>How I work</h2>
+      <ol class="steps">
+        <li><b>Map</b><p>I sit with the team and find the work that repeats every day.</p></li>
+        <li><b>Build one piece</b><p>The first automation is small, and it is tested apart from the live system.</p></li>
+        <li class="hand"><b>A person checks</b><p>It runs in real work while someone reviews what comes out.</p></li>
+        <li><b>Expand</b><p>Once the team trusts the results, we automate the next part and test that nothing already running breaks.</p></li>
+      </ol>
+    </section>
+
+    <section id="experience">
+      <h2>Experience</h2>
+      <div class="role">
+        <p class="when">March 2026 to now</p>
+        <div>
+          <h3>AI Solutions Engineer, independent</h3>
+          <p>I build AI agents and system integrations, from requirements to production. Most of the work above is from this period.</p>
+        </div>
+      </div>
+      <div class="role">
+        <p class="when">2018 to 2026</p>
+        <div>
+          <h3>Automation and software infrastructure team leader, Arad</h3>
+          <p>Arad makes water meters. My work ran on its production line and in its R&amp;D labs.</p>
+          <ul>
+            <li>Led a new calibration platform from requirements to production, on a line that was already running. Calibration became at least 4x faster. Built with .NET, REST, gRPC, Bluetooth and MongoDB.</li>
+            <li>Managed five engineers, plus subcontractors. The team owned R&amp;D's CI/CD, internal applications, test automation and software infrastructure.</li>
+            <li>Automated over 70% of the firmware team's regression testing, on real meters.</li>
+            <li>Built and maintained the production-line testers, which were used to produce hundreds of thousands of units.</li>
+            <li>Moved R&amp;D from SVN to Azure DevOps, and the team to Agile sprints.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="role">
+        <p class="when">2014 to 2018</p>
+        <div>
+          <h3>Automation engineer, R&amp;D, Arad</h3>
+          <ul>
+            <li>Built the C# automation system that runs the product's test suites, and the lab tool that every R&amp;D lab test runs through.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section aria-labelledby="tools">
+      <h2 id="tools">Tools I work with</h2>
+      <dl class="tools">
+        <dt>AI</dt><dd>Claude Code, Claude, ChatGPT, Gemini, AI agents, RAG</dd>
+        <dt>Code</dt><dd>Python, TypeScript, JavaScript, C# and .NET</dd>
+        <dt>Systems and data</dt><dd>REST APIs, webhooks, gRPC, SQL Server, MongoDB</dd>
+        <dt>Production</dt><dd>Azure DevOps, Cloudflare Workers, GitHub Actions, npm, NuGet</dd>
+        <dt>Education</dt><dd>B.Sc. Information Systems, University of Haifa</dd>
+      </dl>
+    </section>
   </main>
-
-  <footer class="contact" id="contact">
-    <h2 class="section">Contact</h2>
-    <div class="contact-row">
-      <a href="mailto:yoavmayer@gmail.com"><span>email</span>yoavmayer@gmail.com</a>
-      <a href="https://www.linkedin.com/in/yoavmayer/"><span>linkedin</span>linkedin.com/in/yoavmayer</a>
-      <a href="https://github.com/YoavMayer"><span>github</span>github.com/YoavMayer</a>
-    </div>
-    <p class="fineprint">© 2026 Yoav Mayer</p>
-  </footer>
-
 </div>
+
+<footer id="contact">
+  <div class="wrap">
+    <h2>Tell me what your team does by hand, or where your agents get stuck</h2>
+    <div class="act"><a class="btn" href="mailto:yoavmayer@gmail.com">yoavmayer@gmail.com</a><a href="https://www.linkedin.com/in/yoavmayer/">LinkedIn</a><a href="https://github.com/YoavMayer">GitHub</a></div>
+  </div>
+</footer>
 </body>
 </html>
